@@ -32,8 +32,8 @@
 td_s32 example_softap_function(td_void)
 {
     /* SoftAp接口的信息 */
-    td_char ssid[WIFI_MAX_SSID_LEN] = "my_softAP";
-    td_char pre_shared_key[WIFI_MAX_KEY_LEN] = "my_password";
+    td_char ssid[WIFI_MAX_SSID_LEN] = "GeYugong_Car";
+    td_char pre_shared_key[WIFI_MAX_KEY_LEN] = "20243121880";
     softap_config_stru hapd_conf = {0};
     softap_config_advance_stru config = {0};
     td_char ifname[WIFI_IFNAME_MAX_SIZE + 1] = "ap0"; /* 创建的SoftAp接口名 */
@@ -49,7 +49,7 @@ td_s32 example_softap_function(td_void)
     (td_void)memcpy_s(hapd_conf.ssid, sizeof(hapd_conf.ssid), ssid, sizeof(ssid));
     (td_void)memcpy_s(hapd_conf.pre_shared_key, WIFI_MAX_KEY_LEN, pre_shared_key, WIFI_MAX_KEY_LEN);
     hapd_conf.security_type = 3; /* 3: 加密方式设置为WPA_WPA2_PSK */
-    hapd_conf.channel_num = 13; /* 13：工作信道设置为13信道 */
+    hapd_conf.channel_num = 6; /* 6：工作信道设置为6信道 */
     hapd_conf.wifi_psk_type = 0;
 
     /* 配置SoftAp网络参数 */
