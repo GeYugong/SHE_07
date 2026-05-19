@@ -23,7 +23,7 @@
 #define WIFI_SCAN_AP_LIMIT               64
 #define WIFI_MAC_LEN                     6
 #define WIFI_STA_SAMPLE_LOG              "[WIFI_STA_SAMPLE]"
-#define WIFI_SCAN_EXPECT_SSID            "my_softAP"
+#define WIFI_SCAN_EXPECT_SSID            "Ge"
 #define WIFI_NOT_AVALLIABLE              0
 #define WIFI_AVALIABE                    1
 #define WIFI_GET_IP_MAX_COUNT            300
@@ -89,7 +89,7 @@ td_s32 example_get_match_network(wifi_sta_config_stru *expected_bss)
     td_s32  ret;
     td_u32  num = 64; /* 64:扫描到的Wi-Fi网络数量 */
     td_char expected_ssid[] = WIFI_SCAN_EXPECT_SSID;
-    td_char key[] = "my_password"; /* 待连接的网络接入密码 */
+    td_char key[] = "gyg121312"; /* 待连接的网络接入密码 */
     td_bool find_ap = TD_FALSE;
     td_u8   bss_index;
     /* 获取扫描结果 */
