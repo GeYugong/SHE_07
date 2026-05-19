@@ -41,9 +41,9 @@ td_s32 example_softap_function(td_void)
     ip4_addr_t   st_gw;
     ip4_addr_t   st_ipaddr;
     ip4_addr_t   st_netmask;
-    IP4_ADDR(&st_ipaddr, 192, 168, 43, 1); /* IP地址设置：192.168.43.1 */
+    IP4_ADDR(&st_ipaddr, 192, 168, 50, 1); /* IP地址设置：192.168.50.1 */
     IP4_ADDR(&st_netmask, 255, 255, 255, 0); /* 子网掩码设置：255.255.255.0 */
-    IP4_ADDR(&st_gw, 192, 168, 43, 2); /* 网关地址设置：192.168.43.2 */
+    IP4_ADDR(&st_gw, 192, 168, 50, 2); /* 网关地址设置：192.168.50.2 */
 
     /* 配置SoftAp基本参数 */
     (td_void)memcpy_s(hapd_conf.ssid, sizeof(hapd_conf.ssid), ssid, sizeof(ssid));
